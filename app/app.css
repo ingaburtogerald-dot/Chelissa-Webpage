@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-heading: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-brand-cyan: #06b6d4;
+  --color-brand-magenta: #d946ef;
+  --color-brand-orange: #f97316;
+  --color-brand-indigo: #312e81;
+  --color-dark-bg: #0f172a;
+}
+
+@layer base {
+  body {
+    @apply bg-dark-bg text-slate-50 font-sans antialiased selection:bg-brand-magenta selection:text-white;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading;
+  }
+}
+
+.glass {
+  @apply bg-slate-800/40 backdrop-blur-md border border-white/10 shadow-xl;
+}
+
+.text-gradient {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-brand-magenta via-brand-orange to-brand-cyan;
+}
